@@ -1,25 +1,8 @@
 {
-  "generated_at_utc": "2026-11-28T21:29:11+00:00",
-  "generated_for_date": "2026-11-28",
-  "source": "https://razorclamsociety.org/dig-dates-time/",
+  "generated_at_utc": "2026-11-29T21:31:31+00:00",
+  "generated_for_date": "2026-11-29",
+  "source": null,
   "error": null,
-  "digs": [
-    {
-      "date": "2026-11-28",
-      "weekday": "Saturday",
-      "low_tide_local": "9:18 PM",
-      "low_tide_24h": "21:18",
-      "low_tide_ft": -0.8,
-      "beaches": [
-        "Mocrocks"
-      ],
-      "series": "evening",
-      "datetime_iso": "2026-11-28T21:18:00-08:00",
-      "priority": "marginal (dark)",
-      "tide_score": 92.0,
-      "in_daylight": false,
-      "sunrise_local": "7:45 AM",
-      "sunset_local": "4:24 PM"
-    }
-  ]
+  "digs": [],
+  "note": "All sources failed; previous calendar.ics retained."
 }
