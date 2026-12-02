@@ -1,8 +1,132 @@
 {
-  "generated_at_utc": "2026-12-01T04:22:44+00:00",
-  "generated_for_date": "2026-12-01",
-  "source": null,
+  "generated_at_utc": "2026-12-02T12:12:04+00:00",
+  "generated_for_date": "2026-12-02",
+  "source": "https://razorclamsociety.org/dig-dates-time/",
   "error": null,
-  "digs": [],
-  "note": "All sources failed; previous calendar.ics retained."
+  "digs": [
+    {
+      "date": "2026-12-05",
+      "weekday": "Saturday",
+      "low_tide_local": "4:07 PM",
+      "low_tide_24h": "16:07",
+      "low_tide_ft": 0.3,
+      "beaches": [
+        "Twin Harbors"
+      ],
+      "series": "evening",
+      "datetime_iso": "2026-12-05T16:07:00-08:00",
+      "priority": "standard",
+      "tide_score": 48.0,
+      "in_daylight": true,
+      "sunrise_local": "7:53 AM",
+      "sunset_local": "4:22 PM"
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "low_tide_local": "4:49 PM",
+      "low_tide_24h": "16:49",
+      "low_tide_ft": -0.2,
+      "beaches": [
+        "Twin Harbors"
+      ],
+      "series": "evening",
+      "datetime_iso": "2026-12-06T16:49:00-08:00",
+      "priority": "standard",
+      "tide_score": 68.0,
+      "in_daylight": true,
+      "sunrise_local": "7:54 AM",
+      "sunset_local": "4:22 PM"
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "low_tide_local": "5:27 PM",
+      "low_tide_24h": "17:27",
+      "low_tide_ft": -0.4,
+      "beaches": [
+        "Twin Harbors",
+        "Mocrocks"
+      ],
+      "series": "evening",
+      "datetime_iso": "2026-12-07T17:27:00-08:00",
+      "priority": "marginal (dark)",
+      "tide_score": 76.0,
+      "in_daylight": false,
+      "sunrise_local": "7:55 AM",
+      "sunset_local": "4:21 PM"
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "low_tide_local": "6:03 PM",
+      "low_tide_24h": "18:03",
+      "low_tide_ft": -0.5,
+      "beaches": [
+        "Twin Harbors",
+        "Mocrocks"
+      ],
+      "series": "evening",
+      "datetime_iso": "2026-12-08T18:03:00-08:00",
+      "priority": "marginal (dark)",
+      "tide_score": 80.0,
+      "in_daylight": false,
+      "sunrise_local": "7:56 AM",
+      "sunset_local": "4:21 PM"
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "low_tide_local": "6:37 PM",
+      "low_tide_24h": "18:37",
+      "low_tide_ft": -0.5,
+      "beaches": [
+        "Twin Harbors",
+        "Copalis"
+      ],
+      "series": "evening",
+      "datetime_iso": "2026-12-09T18:37:00-08:00",
+      "priority": "marginal (dark)",
+      "tide_score": 80.0,
+      "in_daylight": false,
+      "sunrise_local": "7:57 AM",
+      "sunset_local": "4:21 PM"
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "low_tide_local": "7:12 PM",
+      "low_tide_24h": "19:12",
+      "low_tide_ft": -0.4,
+      "beaches": [
+        "Twin Harbors",
+        "Copalis"
+      ],
+      "series": "evening",
+      "datetime_iso": "2026-12-10T19:12:00-08:00",
+      "priority": "marginal (dark)",
+      "tide_score": 76.0,
+      "in_daylight": false,
+      "sunrise_local": "7:58 AM",
+      "sunset_local": "4:21 PM"
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "low_tide_local": "7:48 PM",
+      "low_tide_24h": "19:48",
+      "low_tide_ft": -0.2,
+      "beaches": [
+        "Twin Harbors",
+        "Mocrocks"
+      ],
+      "series": "evening",
+      "datetime_iso": "2026-12-11T19:48:00-08:00",
+      "priority": "marginal (dark)",
+      "tide_score": 68.0,
+      "in_daylight": false,
+      "sunrise_local": "7:58 AM",
+      "sunset_local": "4:21 PM"
+    }
+  ]
 }
