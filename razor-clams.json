@@ -1,26 +1,8 @@
 {
-  "generated_at_utc": "2026-12-11T06:54:35+00:00",
-  "generated_for_date": "2026-12-11",
-  "source": "https://razorclamsociety.org/dig-dates-time/",
+  "generated_at_utc": "2026-12-12T06:53:09+00:00",
+  "generated_for_date": "2026-12-12",
+  "source": null,
   "error": null,
-  "digs": [
-    {
-      "date": "2026-12-11",
-      "weekday": "Friday",
-      "low_tide_local": "7:48 PM",
-      "low_tide_24h": "19:48",
-      "low_tide_ft": -0.2,
-      "beaches": [
-        "Twin Harbors",
-        "Mocrocks"
-      ],
-      "series": "evening",
-      "datetime_iso": "2026-12-11T19:48:00-08:00",
-      "priority": "marginal (dark)",
-      "tide_score": 68.0,
-      "in_daylight": false,
-      "sunrise_local": "7:58 AM",
-      "sunset_local": "4:21 PM"
-    }
-  ]
+  "digs": [],
+  "note": "All sources failed; previous calendar.ics retained."
 }
