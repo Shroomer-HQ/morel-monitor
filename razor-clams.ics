@@ -10,71 +10,71 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:b8dbaa9dc8646ae35a84228abd056681@morel-monitor
-DTSTAMP:20261216T220004Z
+DTSTAMP:20261217T184740Z
 DTSTART:20261221T221300Z
 DTEND:20261222T011300Z
 SUMMARY:🦪 Razor clams — Twin Harbors [priority]
-DESCRIPTION:Low tide: 4:13 PM @ -0.6 ft\nDaylight: 8:05 AM — 4:24 PM\nDig falls in: daylight\nPriority: priority (tide score 84.0/100)\nBeaches: Twin Harbors\nRecommended window: 2:13 PM–5:13 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-16 by razor-clam-monitor.
+DESCRIPTION:Low tide: 4:13 PM @ -0.6 ft\nDaylight: 8:05 AM — 4:24 PM\nDig falls in: daylight\nPriority: priority (tide score 84.0/100)\nBeaches: Twin Harbors\nRecommended window: 2:13 PM–5:13 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-17 by razor-clam-monitor.
 LOCATION:Twin Harbors\, Washington coast
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1a911670649f673b69cf200a71255b26@morel-monitor
-DTSTAMP:20261216T220004Z
+DTSTAMP:20261217T184740Z
 DTSTART:20261222T230200Z
 DTEND:20261223T020200Z
 SUMMARY:🌙 Razor clams — Twin Harbors\, Mocrocks [marginal (dark)]
-DESCRIPTION:Low tide: 5:02 PM @ -1.3 ft\nDaylight: 8:05 AM — 4:25 PM\nDig falls in: darkness\nPriority: marginal (dark) (tide score 100.0/100)\nBeaches: Twin Harbors\, Mocrocks\nRecommended window: 3:02 PM–6:02 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-16 by razor-clam-monitor.
+DESCRIPTION:Low tide: 5:02 PM @ -1.3 ft\nDaylight: 8:05 AM — 4:25 PM\nDig falls in: darkness\nPriority: marginal (dark) (tide score 100.0/100)\nBeaches: Twin Harbors\, Mocrocks\nRecommended window: 3:02 PM–6:02 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-17 by razor-clam-monitor.
 LOCATION:Twin Harbors\, Mocrocks\, Washington coast
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:41a699b99318f3515cf0eaaf04a5a3d0@morel-monitor
-DTSTAMP:20261216T220004Z
+DTSTAMP:20261217T184740Z
 DTSTART:20261223T235000Z
 DTEND:20261224T025000Z
 SUMMARY:🌙 Razor clams — Twin Harbors\, Copalis [marginal (dark)]
-DESCRIPTION:Low tide: 5:50 PM @ -1.8 ft\nDaylight: 8:06 AM — 4:25 PM\nDig falls in: darkness\nPriority: marginal (dark) (tide score 100.0/100)\nBeaches: Twin Harbors\, Copalis\nRecommended window: 3:50 PM–6:50 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-16 by razor-clam-monitor.
+DESCRIPTION:Low tide: 5:50 PM @ -1.8 ft\nDaylight: 8:06 AM — 4:25 PM\nDig falls in: darkness\nPriority: marginal (dark) (tide score 100.0/100)\nBeaches: Twin Harbors\, Copalis\nRecommended window: 3:50 PM–6:50 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-17 by razor-clam-monitor.
 LOCATION:Twin Harbors\, Copalis\, Washington coast
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b3ad5b7b38707275cee50ef2d1b4aee4@morel-monitor
-DTSTAMP:20261216T220004Z
+DTSTAMP:20261217T184740Z
 DTSTART:20261225T003600Z
 DTEND:20261225T033600Z
 SUMMARY:🌙 Razor clams — Twin Harbors [marginal (dark)]
-DESCRIPTION:Low tide: 6:36 PM @ -1.9 ft\nDaylight: 8:06 AM — 4:26 PM\nDig falls in: darkness\nPriority: marginal (dark) (tide score 100.0/100)\nBeaches: Twin Harbors\nRecommended window: 4:36 PM–7:36 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-16 by razor-clam-monitor.
+DESCRIPTION:Low tide: 6:36 PM @ -1.9 ft\nDaylight: 8:06 AM — 4:26 PM\nDig falls in: darkness\nPriority: marginal (dark) (tide score 100.0/100)\nBeaches: Twin Harbors\nRecommended window: 4:36 PM–7:36 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-17 by razor-clam-monitor.
 LOCATION:Twin Harbors\, Washington coast
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:75332ec9dfc370701eb3017e4b301594@morel-monitor
-DTSTAMP:20261216T220004Z
+DTSTAMP:20261217T184740Z
 DTSTART:20261226T012300Z
 DTEND:20261226T042300Z
 SUMMARY:🌙 Razor clams — Twin Harbors [marginal (dark)]
-DESCRIPTION:Low tide: 7:23 PM @ -1.8 ft\nDaylight: 8:06 AM — 4:26 PM\nDig falls in: darkness\nPriority: marginal (dark) (tide score 100.0/100)\nBeaches: Twin Harbors\nRecommended window: 5:23 PM–8:23 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-16 by razor-clam-monitor.
+DESCRIPTION:Low tide: 7:23 PM @ -1.8 ft\nDaylight: 8:06 AM — 4:26 PM\nDig falls in: darkness\nPriority: marginal (dark) (tide score 100.0/100)\nBeaches: Twin Harbors\nRecommended window: 5:23 PM–8:23 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-17 by razor-clam-monitor.
 LOCATION:Twin Harbors\, Washington coast
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:128dfb3af8638f3c0509ce7996c2c95c@morel-monitor
-DTSTAMP:20261216T220004Z
+DTSTAMP:20261217T184740Z
 DTSTART:20261227T020900Z
 DTEND:20261227T050900Z
 SUMMARY:🌙 Razor clams — Twin Harbors\, Mocrocks [marginal (dark)]
-DESCRIPTION:Low tide: 8:09 PM @ -1.4 ft\nDaylight: 8:07 AM — 4:27 PM\nDig falls in: darkness\nPriority: marginal (dark) (tide score 100.0/100)\nBeaches: Twin Harbors\, Mocrocks\nRecommended window: 6:09 PM–9:09 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-16 by razor-clam-monitor.
+DESCRIPTION:Low tide: 8:09 PM @ -1.4 ft\nDaylight: 8:07 AM — 4:27 PM\nDig falls in: darkness\nPriority: marginal (dark) (tide score 100.0/100)\nBeaches: Twin Harbors\, Mocrocks\nRecommended window: 6:09 PM–9:09 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-17 by razor-clam-monitor.
 LOCATION:Twin Harbors\, Mocrocks\, Washington coast
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d1a19e6e413ae64b1a3528e243b9f8ae@morel-monitor
-DTSTAMP:20261216T220004Z
+DTSTAMP:20261217T184740Z
 DTSTART:20261228T025500Z
 DTEND:20261228T055500Z
 SUMMARY:🌙 Razor clams — Twin Harbors\, Copalis [marginal (dark)]
-DESCRIPTION:Low tide: 8:55 PM @ -0.7 ft\nDaylight: 8:07 AM — 4:28 PM\nDig falls in: darkness\nPriority: marginal (dark) (tide score 88.0/100)\nBeaches: Twin Harbors\, Copalis\nRecommended window: 6:55 PM–9:55 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-16 by razor-clam-monitor.
+DESCRIPTION:Low tide: 8:55 PM @ -0.7 ft\nDaylight: 8:07 AM — 4:28 PM\nDig falls in: darkness\nPriority: marginal (dark) (tide score 88.0/100)\nBeaches: Twin Harbors\, Copalis\nRecommended window: 6:55 PM–9:55 PM\n\nStatus: WDFW-announced. Final approval depends on marine toxin (domoic acid)\ntesting — usually confirmed a few days before the dig date.\n\nGenerated 2026-12-17 by razor-clam-monitor.
 LOCATION:Twin Harbors\, Copalis\, Washington coast
 TRANSP:OPAQUE
 END:VEVENT
