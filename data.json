@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T18:47:39+00:00",
-  "generated_for_date": "2026-12-17",
+  "generated_at_utc": "2026-12-18T18:34:55+00:00",
+  "generated_for_date": "2026-12-18",
   "timezone": "America/Los_Angeles",
   "criteria": {
     "_comment": "Qualifying criteria for a morel foraging day. A day 'qualifies' if ALL conditions are met. A 'window' is 3+ consecutive qualifying days. Temperatures in \u00b0F, rainfall in inches.",
@@ -111,29 +111,17 @@
       "burn_id": "labor",
       "days": [
         {
-          "date": "2026-12-03",
-          "tmax_f": 36.7,
-          "tmin_f": 34.1,
-          "precip_in": 0.094,
-          "qualifies": false,
-          "trailing_rain_14d_in": 0.09,
-          "trailing_rain_3d_in": 0.09,
-          "reasons": [
-            "tmax 37\u00b0F < 55\u00b0F",
-            "14d rain 0.09\" < 1.0\""
-          ]
-        },
-        {
           "date": "2026-12-04",
           "tmax_f": 44.8,
           "tmin_f": 34.8,
           "precip_in": 0.016,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.11,
-          "trailing_rain_3d_in": 0.11,
+          "trailing_rain_14d_in": 0.02,
+          "trailing_rain_3d_in": 0.02,
           "reasons": [
             "tmax 45\u00b0F < 55\u00b0F",
-            "14d rain 0.11\" < 1.0\""
+            "14d rain 0.02\" < 1.0\"",
+            "3d rain 0.02\" < 0.05\""
           ]
         },
         {
@@ -142,12 +130,13 @@
           "tmin_f": 33.2,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.11,
-          "trailing_rain_3d_in": 0.11,
+          "trailing_rain_14d_in": 0.02,
+          "trailing_rain_3d_in": 0.02,
           "reasons": [
             "tmax 43\u00b0F < 55\u00b0F",
             "tmin 33\u00b0F < 34\u00b0F",
-            "14d rain 0.11\" < 1.0\""
+            "14d rain 0.02\" < 1.0\"",
+            "3d rain 0.02\" < 0.05\""
           ]
         },
         {
@@ -156,12 +145,12 @@
           "tmin_f": 31.3,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.11,
+          "trailing_rain_14d_in": 0.02,
           "trailing_rain_3d_in": 0.02,
           "reasons": [
             "tmax 35\u00b0F < 55\u00b0F",
             "tmin 31\u00b0F < 34\u00b0F",
-            "14d rain 0.11\" < 1.0\"",
+            "14d rain 0.02\" < 1.0\"",
             "3d rain 0.02\" < 0.05\""
           ]
         },
@@ -171,12 +160,12 @@
           "tmin_f": 31.3,
           "precip_in": 0.102,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.21,
+          "trailing_rain_14d_in": 0.12,
           "trailing_rain_3d_in": 0.1,
           "reasons": [
             "tmax 42\u00b0F < 55\u00b0F",
             "tmin 31\u00b0F < 34\u00b0F",
-            "14d rain 0.21\" < 1.0\""
+            "14d rain 0.12\" < 1.0\""
           ]
         },
         {
@@ -185,11 +174,11 @@
           "tmin_f": 35.1,
           "precip_in": 0.327,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.54,
+          "trailing_rain_14d_in": 0.45,
           "trailing_rain_3d_in": 0.43,
           "reasons": [
             "tmax 45\u00b0F < 55\u00b0F",
-            "14d rain 0.54\" < 1.0\""
+            "14d rain 0.45\" < 1.0\""
           ]
         },
         {
@@ -198,11 +187,11 @@
           "tmin_f": 37.0,
           "precip_in": 0.201,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.74,
+          "trailing_rain_14d_in": 0.65,
           "trailing_rain_3d_in": 0.63,
           "reasons": [
             "tmax 44\u00b0F < 55\u00b0F",
-            "14d rain 0.74\" < 1.0\""
+            "14d rain 0.65\" < 1.0\""
           ]
         },
         {
@@ -211,12 +200,12 @@
           "tmin_f": 33.1,
           "precip_in": 0.031,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.77,
+          "trailing_rain_14d_in": 0.68,
           "trailing_rain_3d_in": 0.56,
           "reasons": [
             "tmax 45\u00b0F < 55\u00b0F",
             "tmin 33\u00b0F < 34\u00b0F",
-            "14d rain 0.77\" < 1.0\""
+            "14d rain 0.68\" < 1.0\""
           ]
         },
         {
@@ -225,12 +214,12 @@
           "tmin_f": 31.9,
           "precip_in": 0.094,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.86,
+          "trailing_rain_14d_in": 0.77,
           "trailing_rain_3d_in": 0.33,
           "reasons": [
             "tmax 40\u00b0F < 55\u00b0F",
             "tmin 32\u00b0F < 34\u00b0F",
-            "14d rain 0.86\" < 1.0\""
+            "14d rain 0.77\" < 1.0\""
           ]
         },
         {
@@ -239,12 +228,12 @@
           "tmin_f": 30.4,
           "precip_in": 0.016,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.88,
+          "trailing_rain_14d_in": 0.79,
           "trailing_rain_3d_in": 0.14,
           "reasons": [
             "tmax 39\u00b0F < 55\u00b0F",
             "tmin 30\u00b0F < 34\u00b0F",
-            "14d rain 0.88\" < 1.0\""
+            "14d rain 0.79\" < 1.0\""
           ]
         },
         {
@@ -253,7 +242,7 @@
           "tmin_f": 32.7,
           "precip_in": 0.358,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.24,
+          "trailing_rain_14d_in": 1.15,
           "trailing_rain_3d_in": 0.47,
           "reasons": [
             "tmax 42\u00b0F < 55\u00b0F",
@@ -266,7 +255,7 @@
           "tmin_f": 37.8,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.24,
+          "trailing_rain_14d_in": 1.15,
           "trailing_rain_3d_in": 0.37,
           "reasons": [
             "tmax 47\u00b0F < 55\u00b0F"
@@ -278,7 +267,7 @@
           "tmin_f": 32.1,
           "precip_in": 0.087,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.33,
+          "trailing_rain_14d_in": 1.23,
           "trailing_rain_3d_in": 0.44,
           "reasons": [
             "tmax 41\u00b0F < 55\u00b0F",
@@ -291,7 +280,7 @@
           "tmin_f": 26.2,
           "precip_in": 0.189,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.51,
+          "trailing_rain_14d_in": 1.42,
           "trailing_rain_3d_in": 0.28,
           "reasons": [
             "tmax 34\u00b0F < 55\u00b0F",
@@ -301,99 +290,114 @@
         },
         {
           "date": "2026-12-17",
-          "tmax_f": 38.5,
+          "tmax_f": 36.1,
           "tmin_f": 28.6,
-          "precip_in": 0.24,
+          "precip_in": 0.157,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.66,
-          "trailing_rain_3d_in": 0.52,
+          "trailing_rain_14d_in": 1.58,
+          "trailing_rain_3d_in": 0.43,
           "reasons": [
-            "tmax 38\u00b0F < 55\u00b0F",
+            "tmax 36\u00b0F < 55\u00b0F",
             "tmin 29\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-18",
-          "tmax_f": 40.4,
-          "tmin_f": 34.2,
-          "precip_in": 0.374,
+          "tmax_f": 42.7,
+          "tmin_f": 33.0,
+          "precip_in": 0.358,
           "qualifies": false,
-          "trailing_rain_14d_in": 2.02,
-          "trailing_rain_3d_in": 0.8,
+          "trailing_rain_14d_in": 1.92,
+          "trailing_rain_3d_in": 0.7,
           "reasons": [
-            "tmax 40\u00b0F < 55\u00b0F",
+            "tmax 43\u00b0F < 55\u00b0F",
+            "tmin 33\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-19",
-          "tmax_f": 38.6,
-          "tmin_f": 27.2,
-          "precip_in": 0.44,
+          "tmax_f": 34.9,
+          "tmin_f": 28.7,
+          "precip_in": 0.37,
           "qualifies": false,
-          "trailing_rain_14d_in": 2.46,
-          "trailing_rain_3d_in": 1.05,
+          "trailing_rain_14d_in": 2.29,
+          "trailing_rain_3d_in": 0.89,
           "reasons": [
-            "tmax 39\u00b0F < 55\u00b0F",
-            "tmin 27\u00b0F < 34\u00b0F",
+            "tmax 35\u00b0F < 55\u00b0F",
+            "tmin 29\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-20",
-          "tmax_f": 33.3,
+          "tmax_f": 32.2,
           "tmin_f": 26.4,
-          "precip_in": 0.063,
+          "precip_in": 1.033,
           "qualifies": false,
-          "trailing_rain_14d_in": 2.52,
-          "trailing_rain_3d_in": 0.88,
+          "trailing_rain_14d_in": 3.32,
+          "trailing_rain_3d_in": 1.76,
           "reasons": [
-            "tmax 33\u00b0F < 55\u00b0F",
+            "tmax 32\u00b0F < 55\u00b0F",
             "tmin 26\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-21",
-          "tmax_f": 32.4,
-          "tmin_f": 19.1,
-          "precip_in": 0.0,
+          "tmax_f": 32.5,
+          "tmin_f": 15.1,
+          "precip_in": 0.102,
           "qualifies": false,
-          "trailing_rain_14d_in": 2.42,
-          "trailing_rain_3d_in": 0.5,
+          "trailing_rain_14d_in": 3.32,
+          "trailing_rain_3d_in": 1.5,
           "reasons": [
             "tmax 32\u00b0F < 55\u00b0F",
-            "tmin 19\u00b0F < 34\u00b0F",
+            "tmin 15\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-22",
-          "tmax_f": 32.2,
-          "tmin_f": 15.9,
+          "tmax_f": 31.0,
+          "tmin_f": 9.5,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 2.09,
-          "trailing_rain_3d_in": 0.06,
+          "trailing_rain_14d_in": 3.0,
+          "trailing_rain_3d_in": 1.14,
           "reasons": [
-            "tmax 32\u00b0F < 55\u00b0F",
-            "tmin 16\u00b0F < 34\u00b0F",
+            "tmax 31\u00b0F < 55\u00b0F",
+            "tmin 10\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-23",
-          "tmax_f": 27.4,
-          "tmin_f": 16.2,
+          "tmax_f": 23.1,
+          "tmin_f": 5.5,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.89,
-          "trailing_rain_3d_in": 0.0,
+          "trailing_rain_14d_in": 2.79,
+          "trailing_rain_3d_in": 0.1,
           "reasons": [
-            "tmax 27\u00b0F < 55\u00b0F",
-            "tmin 16\u00b0F < 34\u00b0F",
-            "3d rain 0.00\" < 0.05\"",
+            "tmax 23\u00b0F < 55\u00b0F",
+            "tmin 6\u00b0F < 34\u00b0F",
+            "hard freeze in trailing 7d"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "tmax_f": 20.4,
+          "tmin_f": 4.5,
+          "precip_in": 0.043,
+          "qualifies": false,
+          "trailing_rain_14d_in": 2.81,
+          "trailing_rain_3d_in": 0.04,
+          "reasons": [
+            "tmax 20\u00b0F < 55\u00b0F",
+            "tmin 4\u00b0F < 34\u00b0F",
+            "3d rain 0.04\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
         }
@@ -405,30 +409,17 @@
       "burn_id": "sugarloaf",
       "days": [
         {
-          "date": "2026-12-03",
-          "tmax_f": 37.0,
-          "tmin_f": 33.7,
-          "precip_in": 0.098,
-          "qualifies": false,
-          "trailing_rain_14d_in": 0.1,
-          "trailing_rain_3d_in": 0.1,
-          "reasons": [
-            "tmax 37\u00b0F < 55\u00b0F",
-            "tmin 34\u00b0F < 34\u00b0F",
-            "14d rain 0.10\" < 1.0\""
-          ]
-        },
-        {
           "date": "2026-12-04",
           "tmax_f": 45.4,
           "tmin_f": 35.5,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.1,
-          "trailing_rain_3d_in": 0.1,
+          "trailing_rain_14d_in": 0.0,
+          "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 45\u00b0F < 55\u00b0F",
-            "14d rain 0.10\" < 1.0\""
+            "14d rain 0.00\" < 1.0\"",
+            "3d rain 0.00\" < 0.05\""
           ]
         },
         {
@@ -437,12 +428,13 @@
           "tmin_f": 32.6,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.1,
-          "trailing_rain_3d_in": 0.1,
+          "trailing_rain_14d_in": 0.0,
+          "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 41\u00b0F < 55\u00b0F",
             "tmin 33\u00b0F < 34\u00b0F",
-            "14d rain 0.10\" < 1.0\""
+            "14d rain 0.00\" < 1.0\"",
+            "3d rain 0.00\" < 0.05\""
           ]
         },
         {
@@ -451,12 +443,12 @@
           "tmin_f": 30.0,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.1,
+          "trailing_rain_14d_in": 0.0,
           "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 33\u00b0F < 55\u00b0F",
             "tmin 30\u00b0F < 34\u00b0F",
-            "14d rain 0.10\" < 1.0\"",
+            "14d rain 0.00\" < 1.0\"",
             "3d rain 0.00\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
@@ -467,12 +459,12 @@
           "tmin_f": 31.2,
           "precip_in": 0.047,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.15,
+          "trailing_rain_14d_in": 0.05,
           "trailing_rain_3d_in": 0.05,
           "reasons": [
             "tmax 41\u00b0F < 55\u00b0F",
             "tmin 31\u00b0F < 34\u00b0F",
-            "14d rain 0.15\" < 1.0\"",
+            "14d rain 0.05\" < 1.0\"",
             "3d rain 0.05\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
@@ -483,11 +475,11 @@
           "tmin_f": 37.6,
           "precip_in": 0.224,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.37,
+          "trailing_rain_14d_in": 0.27,
           "trailing_rain_3d_in": 0.27,
           "reasons": [
             "tmax 49\u00b0F < 55\u00b0F",
-            "14d rain 0.37\" < 1.0\"",
+            "14d rain 0.27\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -497,11 +489,11 @@
           "tmin_f": 37.7,
           "precip_in": 0.193,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.56,
+          "trailing_rain_14d_in": 0.46,
           "trailing_rain_3d_in": 0.46,
           "reasons": [
             "tmax 43\u00b0F < 55\u00b0F",
-            "14d rain 0.56\" < 1.0\"",
+            "14d rain 0.46\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -511,11 +503,11 @@
           "tmin_f": 35.5,
           "precip_in": 0.031,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.59,
+          "trailing_rain_14d_in": 0.49,
           "trailing_rain_3d_in": 0.45,
           "reasons": [
             "tmax 50\u00b0F < 55\u00b0F",
-            "14d rain 0.59\" < 1.0\"",
+            "14d rain 0.49\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -525,12 +517,12 @@
           "tmin_f": 33.6,
           "precip_in": 0.031,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.62,
+          "trailing_rain_14d_in": 0.53,
           "trailing_rain_3d_in": 0.26,
           "reasons": [
             "tmax 41\u00b0F < 55\u00b0F",
             "tmin 34\u00b0F < 34\u00b0F",
-            "14d rain 0.62\" < 1.0\"",
+            "14d rain 0.53\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -540,12 +532,12 @@
           "tmin_f": 30.1,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.62,
+          "trailing_rain_14d_in": 0.53,
           "trailing_rain_3d_in": 0.06,
           "reasons": [
             "tmax 40\u00b0F < 55\u00b0F",
             "tmin 30\u00b0F < 34\u00b0F",
-            "14d rain 0.62\" < 1.0\"",
+            "14d rain 0.53\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -555,11 +547,11 @@
           "tmin_f": 34.0,
           "precip_in": 0.059,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.68,
+          "trailing_rain_14d_in": 0.58,
           "trailing_rain_3d_in": 0.09,
           "reasons": [
             "tmax 46\u00b0F < 55\u00b0F",
-            "14d rain 0.68\" < 1.0\""
+            "14d rain 0.58\" < 1.0\""
           ]
         },
         {
@@ -568,12 +560,12 @@
           "tmin_f": 33.7,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.68,
+          "trailing_rain_14d_in": 0.58,
           "trailing_rain_3d_in": 0.06,
           "reasons": [
             "tmax 48\u00b0F < 55\u00b0F",
             "tmin 34\u00b0F < 34\u00b0F",
-            "14d rain 0.68\" < 1.0\""
+            "14d rain 0.58\" < 1.0\""
           ]
         },
         {
@@ -582,11 +574,11 @@
           "tmin_f": 34.4,
           "precip_in": 0.26,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.94,
+          "trailing_rain_14d_in": 0.84,
           "trailing_rain_3d_in": 0.32,
           "reasons": [
             "tmax 42\u00b0F < 55\u00b0F",
-            "14d rain 0.94\" < 1.0\""
+            "14d rain 0.84\" < 1.0\""
           ]
         },
         {
@@ -595,108 +587,122 @@
           "tmin_f": 31.0,
           "precip_in": 0.043,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.99,
+          "trailing_rain_14d_in": 0.89,
           "trailing_rain_3d_in": 0.3,
           "reasons": [
             "tmax 35\u00b0F < 55\u00b0F",
             "tmin 31\u00b0F < 34\u00b0F",
-            "14d rain 0.99\" < 1.0\""
+            "14d rain 0.89\" < 1.0\""
           ]
         },
         {
           "date": "2026-12-17",
           "tmax_f": 36.6,
-          "tmin_f": 31.5,
-          "precip_in": 0.276,
+          "tmin_f": 31.4,
+          "precip_in": 0.118,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.16,
-          "trailing_rain_3d_in": 0.58,
+          "trailing_rain_14d_in": 1.01,
+          "trailing_rain_3d_in": 0.42,
           "reasons": [
             "tmax 37\u00b0F < 55\u00b0F",
-            "tmin 32\u00b0F < 34\u00b0F"
+            "tmin 31\u00b0F < 34\u00b0F"
           ]
         },
         {
           "date": "2026-12-18",
-          "tmax_f": 41.4,
-          "tmin_f": 34.6,
-          "precip_in": 0.244,
+          "tmax_f": 45.8,
+          "tmin_f": 32.9,
+          "precip_in": 0.26,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.41,
-          "trailing_rain_3d_in": 0.56,
+          "trailing_rain_14d_in": 1.27,
+          "trailing_rain_3d_in": 0.42,
           "reasons": [
-            "tmax 41\u00b0F < 55\u00b0F"
+            "tmax 46\u00b0F < 55\u00b0F",
+            "tmin 33\u00b0F < 34\u00b0F"
           ]
         },
         {
           "date": "2026-12-19",
-          "tmax_f": 40.1,
-          "tmin_f": 24.1,
-          "precip_in": 0.3,
+          "tmax_f": 36.0,
+          "tmin_f": 29.8,
+          "precip_in": 0.24,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.71,
-          "trailing_rain_3d_in": 0.82,
+          "trailing_rain_14d_in": 1.51,
+          "trailing_rain_3d_in": 0.62,
           "reasons": [
-            "tmax 40\u00b0F < 55\u00b0F",
-            "tmin 24\u00b0F < 34\u00b0F",
+            "tmax 36\u00b0F < 55\u00b0F",
+            "tmin 30\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-20",
-          "tmax_f": 32.3,
-          "tmin_f": 24.9,
-          "precip_in": 0.008,
+          "tmax_f": 32.5,
+          "tmin_f": 22.2,
+          "precip_in": 0.765,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.72,
-          "trailing_rain_3d_in": 0.55,
+          "trailing_rain_14d_in": 2.27,
+          "trailing_rain_3d_in": 1.27,
           "reasons": [
             "tmax 32\u00b0F < 55\u00b0F",
-            "tmin 25\u00b0F < 34\u00b0F",
+            "tmin 22\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-21",
-          "tmax_f": 33.8,
-          "tmin_f": 17.5,
-          "precip_in": 0.0,
+          "tmax_f": 34.8,
+          "tmin_f": 12.3,
+          "precip_in": 0.004,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.67,
-          "trailing_rain_3d_in": 0.31,
+          "trailing_rain_14d_in": 2.23,
+          "trailing_rain_3d_in": 1.01,
           "reasons": [
-            "tmax 34\u00b0F < 55\u00b0F",
-            "tmin 18\u00b0F < 34\u00b0F",
+            "tmax 35\u00b0F < 55\u00b0F",
+            "tmin 12\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-22",
-          "tmax_f": 32.1,
-          "tmin_f": 14.9,
+          "tmax_f": 29.7,
+          "tmin_f": 6.7,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.45,
-          "trailing_rain_3d_in": 0.01,
+          "trailing_rain_14d_in": 2.0,
+          "trailing_rain_3d_in": 0.77,
           "reasons": [
-            "tmax 32\u00b0F < 55\u00b0F",
-            "tmin 15\u00b0F < 34\u00b0F",
-            "3d rain 0.01\" < 0.05\"",
+            "tmax 30\u00b0F < 55\u00b0F",
+            "tmin 7\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-23",
-          "tmax_f": 24.7,
-          "tmin_f": 15.4,
-          "precip_in": 0.008,
+          "tmax_f": 21.0,
+          "tmin_f": 5.3,
+          "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.26,
-          "trailing_rain_3d_in": 0.01,
+          "trailing_rain_14d_in": 1.81,
+          "trailing_rain_3d_in": 0.0,
           "reasons": [
-            "tmax 25\u00b0F < 55\u00b0F",
-            "tmin 15\u00b0F < 34\u00b0F",
-            "3d rain 0.01\" < 0.05\"",
+            "tmax 21\u00b0F < 55\u00b0F",
+            "tmin 5\u00b0F < 34\u00b0F",
+            "3d rain 0.00\" < 0.05\"",
+            "hard freeze in trailing 7d"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "tmax_f": 20.7,
+          "tmin_f": 5.1,
+          "precip_in": 0.071,
+          "qualifies": false,
+          "trailing_rain_14d_in": 1.85,
+          "trailing_rain_3d_in": 0.07,
+          "reasons": [
+            "tmax 21\u00b0F < 55\u00b0F",
+            "tmin 5\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         }
@@ -708,32 +714,18 @@
       "burn_id": "pomas",
       "days": [
         {
-          "date": "2026-12-03",
-          "tmax_f": 32.6,
-          "tmin_f": 24.5,
-          "precip_in": 0.193,
-          "qualifies": false,
-          "trailing_rain_14d_in": 0.19,
-          "trailing_rain_3d_in": 0.19,
-          "reasons": [
-            "tmax 33\u00b0F < 55\u00b0F",
-            "tmin 24\u00b0F < 34\u00b0F",
-            "14d rain 0.19\" < 1.0\"",
-            "hard freeze in trailing 7d"
-          ]
-        },
-        {
           "date": "2026-12-04",
           "tmax_f": 38.2,
           "tmin_f": 26.0,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.19,
-          "trailing_rain_3d_in": 0.19,
+          "trailing_rain_14d_in": 0.0,
+          "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 38\u00b0F < 55\u00b0F",
             "tmin 26\u00b0F < 34\u00b0F",
-            "14d rain 0.19\" < 1.0\"",
+            "14d rain 0.00\" < 1.0\"",
+            "3d rain 0.00\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -743,12 +735,13 @@
           "tmin_f": 21.1,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.19,
-          "trailing_rain_3d_in": 0.19,
+          "trailing_rain_14d_in": 0.0,
+          "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 36\u00b0F < 55\u00b0F",
             "tmin 21\u00b0F < 34\u00b0F",
-            "14d rain 0.19\" < 1.0\"",
+            "14d rain 0.00\" < 1.0\"",
+            "3d rain 0.00\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -758,12 +751,12 @@
           "tmin_f": 18.9,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.19,
+          "trailing_rain_14d_in": 0.0,
           "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 31\u00b0F < 55\u00b0F",
             "tmin 19\u00b0F < 34\u00b0F",
-            "14d rain 0.19\" < 1.0\"",
+            "14d rain 0.00\" < 1.0\"",
             "3d rain 0.00\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
@@ -774,12 +767,12 @@
           "tmin_f": 27.5,
           "precip_in": 0.165,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.36,
+          "trailing_rain_14d_in": 0.17,
           "trailing_rain_3d_in": 0.17,
           "reasons": [
             "tmax 38\u00b0F < 55\u00b0F",
             "tmin 28\u00b0F < 34\u00b0F",
-            "14d rain 0.36\" < 1.0\"",
+            "14d rain 0.17\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -789,12 +782,12 @@
           "tmin_f": 28.8,
           "precip_in": 0.606,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.96,
+          "trailing_rain_14d_in": 0.77,
           "trailing_rain_3d_in": 0.77,
           "reasons": [
             "tmax 39\u00b0F < 55\u00b0F",
             "tmin 29\u00b0F < 34\u00b0F",
-            "14d rain 0.96\" < 1.0\"",
+            "14d rain 0.77\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -804,7 +797,7 @@
           "tmin_f": 30.2,
           "precip_in": 0.555,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.52,
+          "trailing_rain_14d_in": 1.33,
           "trailing_rain_3d_in": 1.33,
           "reasons": [
             "tmax 40\u00b0F < 55\u00b0F",
@@ -818,7 +811,7 @@
           "tmin_f": 23.5,
           "precip_in": 0.315,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.83,
+          "trailing_rain_14d_in": 1.64,
           "trailing_rain_3d_in": 1.48,
           "reasons": [
             "tmax 39\u00b0F < 55\u00b0F",
@@ -832,7 +825,7 @@
           "tmin_f": 18.4,
           "precip_in": 0.157,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.99,
+          "trailing_rain_14d_in": 1.8,
           "trailing_rain_3d_in": 1.03,
           "reasons": [
             "tmax 30\u00b0F < 55\u00b0F",
@@ -846,7 +839,7 @@
           "tmin_f": 16.2,
           "precip_in": 0.016,
           "qualifies": false,
-          "trailing_rain_14d_in": 2.01,
+          "trailing_rain_14d_in": 1.81,
           "trailing_rain_3d_in": 0.49,
           "reasons": [
             "tmax 30\u00b0F < 55\u00b0F",
@@ -860,7 +853,7 @@
           "tmin_f": 27.1,
           "precip_in": 0.358,
           "qualifies": false,
-          "trailing_rain_14d_in": 2.37,
+          "trailing_rain_14d_in": 2.17,
           "trailing_rain_3d_in": 0.53,
           "reasons": [
             "tmax 36\u00b0F < 55\u00b0F",
@@ -874,7 +867,7 @@
           "tmin_f": 33.3,
           "precip_in": 0.087,
           "qualifies": false,
-          "trailing_rain_14d_in": 2.45,
+          "trailing_rain_14d_in": 2.26,
           "trailing_rain_3d_in": 0.46,
           "reasons": [
             "tmax 38\u00b0F < 55\u00b0F",
@@ -888,7 +881,7 @@
           "tmin_f": 23.7,
           "precip_in": 0.157,
           "qualifies": false,
-          "trailing_rain_14d_in": 2.61,
+          "trailing_rain_14d_in": 2.42,
           "trailing_rain_3d_in": 0.6,
           "reasons": [
             "tmax 34\u00b0F < 55\u00b0F",
@@ -902,7 +895,7 @@
           "tmin_f": 22.0,
           "precip_in": 0.161,
           "qualifies": false,
-          "trailing_rain_14d_in": 2.77,
+          "trailing_rain_14d_in": 2.58,
           "trailing_rain_3d_in": 0.41,
           "reasons": [
             "tmax 32\u00b0F < 55\u00b0F",
@@ -912,101 +905,114 @@
         },
         {
           "date": "2026-12-17",
-          "tmax_f": 36.2,
+          "tmax_f": 35.4,
           "tmin_f": 31.6,
-          "precip_in": 0.878,
+          "precip_in": 0.283,
           "qualifies": false,
-          "trailing_rain_14d_in": 3.46,
-          "trailing_rain_3d_in": 1.2,
+          "trailing_rain_14d_in": 2.86,
+          "trailing_rain_3d_in": 0.6,
           "reasons": [
-            "tmax 36\u00b0F < 55\u00b0F",
+            "tmax 35\u00b0F < 55\u00b0F",
             "tmin 32\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-18",
-          "tmax_f": 33.9,
-          "tmin_f": 25.7,
-          "precip_in": 0.917,
+          "tmax_f": 35.3,
+          "tmin_f": 26.1,
+          "precip_in": 0.669,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.37,
-          "trailing_rain_3d_in": 1.96,
+          "trailing_rain_14d_in": 3.53,
+          "trailing_rain_3d_in": 1.11,
           "reasons": [
-            "tmax 34\u00b0F < 55\u00b0F",
+            "tmax 35\u00b0F < 55\u00b0F",
             "tmin 26\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-19",
-          "tmax_f": 30.1,
-          "tmin_f": 13.1,
-          "precip_in": 0.669,
+          "tmax_f": 29.2,
+          "tmin_f": 20.6,
+          "precip_in": 0.272,
           "qualifies": false,
-          "trailing_rain_14d_in": 5.04,
-          "trailing_rain_3d_in": 2.46,
+          "trailing_rain_14d_in": 3.8,
+          "trailing_rain_3d_in": 1.22,
           "reasons": [
-            "tmax 30\u00b0F < 55\u00b0F",
-            "tmin 13\u00b0F < 34\u00b0F",
+            "tmax 29\u00b0F < 55\u00b0F",
+            "tmin 21\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-20",
-          "tmax_f": 26.0,
-          "tmin_f": 12.9,
-          "precip_in": 0.0,
+          "tmax_f": 26.8,
+          "tmin_f": 14.5,
+          "precip_in": 0.476,
           "qualifies": false,
-          "trailing_rain_14d_in": 5.04,
-          "trailing_rain_3d_in": 1.59,
+          "trailing_rain_14d_in": 4.28,
+          "trailing_rain_3d_in": 1.42,
           "reasons": [
-            "tmax 26\u00b0F < 55\u00b0F",
-            "tmin 13\u00b0F < 34\u00b0F",
+            "tmax 27\u00b0F < 55\u00b0F",
+            "tmin 14\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-21",
-          "tmax_f": 23.5,
-          "tmin_f": 7.7,
-          "precip_in": 0.0,
+          "tmax_f": 24.9,
+          "tmin_f": 7.2,
+          "precip_in": 0.016,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.88,
-          "trailing_rain_3d_in": 0.67,
+          "trailing_rain_14d_in": 4.13,
+          "trailing_rain_3d_in": 0.76,
           "reasons": [
-            "tmax 24\u00b0F < 55\u00b0F",
-            "tmin 8\u00b0F < 34\u00b0F",
+            "tmax 25\u00b0F < 55\u00b0F",
+            "tmin 7\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-22",
-          "tmax_f": 25.8,
-          "tmin_f": 5.6,
+          "tmax_f": 26.3,
+          "tmin_f": 4.1,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.27,
-          "trailing_rain_3d_in": 0.0,
+          "trailing_rain_14d_in": 3.52,
+          "trailing_rain_3d_in": 0.49,
           "reasons": [
             "tmax 26\u00b0F < 55\u00b0F",
-            "tmin 6\u00b0F < 34\u00b0F",
-            "3d rain 0.00\" < 0.05\"",
+            "tmin 4\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-23",
-          "tmax_f": 20.4,
-          "tmin_f": 6.2,
-          "precip_in": 0.008,
+          "tmax_f": 19.7,
+          "tmin_f": 2.9,
+          "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 3.72,
-          "trailing_rain_3d_in": 0.01,
+          "trailing_rain_14d_in": 2.97,
+          "trailing_rain_3d_in": 0.02,
           "reasons": [
             "tmax 20\u00b0F < 55\u00b0F",
-            "tmin 6\u00b0F < 34\u00b0F",
-            "3d rain 0.01\" < 0.05\"",
+            "tmin 3\u00b0F < 34\u00b0F",
+            "3d rain 0.02\" < 0.05\"",
+            "hard freeze in trailing 7d"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "tmax_f": 17.8,
+          "tmin_f": 1.2,
+          "precip_in": 0.224,
+          "qualifies": false,
+          "trailing_rain_14d_in": 2.88,
+          "trailing_rain_3d_in": 0.22,
+          "reasons": [
+            "tmax 18\u00b0F < 55\u00b0F",
+            "tmin 1\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         }
@@ -1018,32 +1024,18 @@
       "burn_id": "wildcat",
       "days": [
         {
-          "date": "2026-12-03",
-          "tmax_f": 33.6,
-          "tmin_f": 27.6,
-          "precip_in": 0.303,
-          "qualifies": false,
-          "trailing_rain_14d_in": 0.3,
-          "trailing_rain_3d_in": 0.3,
-          "reasons": [
-            "tmax 34\u00b0F < 55\u00b0F",
-            "tmin 28\u00b0F < 34\u00b0F",
-            "14d rain 0.30\" < 1.0\"",
-            "hard freeze in trailing 7d"
-          ]
-        },
-        {
           "date": "2026-12-04",
           "tmax_f": 34.3,
           "tmin_f": 26.1,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.3,
-          "trailing_rain_3d_in": 0.3,
+          "trailing_rain_14d_in": 0.0,
+          "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 34\u00b0F < 55\u00b0F",
             "tmin 26\u00b0F < 34\u00b0F",
-            "14d rain 0.30\" < 1.0\"",
+            "14d rain 0.00\" < 1.0\"",
+            "3d rain 0.00\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -1053,12 +1045,13 @@
           "tmin_f": 27.3,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.3,
-          "trailing_rain_3d_in": 0.3,
+          "trailing_rain_14d_in": 0.0,
+          "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 37\u00b0F < 55\u00b0F",
             "tmin 27\u00b0F < 34\u00b0F",
-            "14d rain 0.30\" < 1.0\"",
+            "14d rain 0.00\" < 1.0\"",
+            "3d rain 0.00\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -1068,12 +1061,12 @@
           "tmin_f": 24.4,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.3,
+          "trailing_rain_14d_in": 0.0,
           "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 35\u00b0F < 55\u00b0F",
             "tmin 24\u00b0F < 34\u00b0F",
-            "14d rain 0.30\" < 1.0\"",
+            "14d rain 0.00\" < 1.0\"",
             "3d rain 0.00\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
@@ -1084,12 +1077,12 @@
           "tmin_f": 25.8,
           "precip_in": 0.028,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.33,
+          "trailing_rain_14d_in": 0.03,
           "trailing_rain_3d_in": 0.03,
           "reasons": [
             "tmax 34\u00b0F < 55\u00b0F",
             "tmin 26\u00b0F < 34\u00b0F",
-            "14d rain 0.33\" < 1.0\"",
+            "14d rain 0.03\" < 1.0\"",
             "3d rain 0.03\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
@@ -1100,7 +1093,7 @@
           "tmin_f": 31.6,
           "precip_in": 1.524,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.85,
+          "trailing_rain_14d_in": 1.55,
           "trailing_rain_3d_in": 1.55,
           "reasons": [
             "tmax 39\u00b0F < 55\u00b0F",
@@ -1114,7 +1107,7 @@
           "tmin_f": 29.8,
           "precip_in": 0.819,
           "qualifies": false,
-          "trailing_rain_14d_in": 2.67,
+          "trailing_rain_14d_in": 2.37,
           "trailing_rain_3d_in": 2.37,
           "reasons": [
             "tmax 41\u00b0F < 55\u00b0F",
@@ -1128,7 +1121,7 @@
           "tmin_f": 23.8,
           "precip_in": 0.992,
           "qualifies": false,
-          "trailing_rain_14d_in": 3.67,
+          "trailing_rain_14d_in": 3.36,
           "trailing_rain_3d_in": 3.33,
           "reasons": [
             "tmax 38\u00b0F < 55\u00b0F",
@@ -1142,7 +1135,7 @@
           "tmin_f": 18.0,
           "precip_in": 0.114,
           "qualifies": false,
-          "trailing_rain_14d_in": 3.78,
+          "trailing_rain_14d_in": 3.48,
           "trailing_rain_3d_in": 1.93,
           "reasons": [
             "tmax 27\u00b0F < 55\u00b0F",
@@ -1156,7 +1149,7 @@
           "tmin_f": 14.6,
           "precip_in": 0.016,
           "qualifies": false,
-          "trailing_rain_14d_in": 3.8,
+          "trailing_rain_14d_in": 3.49,
           "trailing_rain_3d_in": 1.12,
           "reasons": [
             "tmax 29\u00b0F < 55\u00b0F",
@@ -1170,7 +1163,7 @@
           "tmin_f": 24.7,
           "precip_in": 0.256,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.05,
+          "trailing_rain_14d_in": 3.75,
           "trailing_rain_3d_in": 0.39,
           "reasons": [
             "tmax 35\u00b0F < 55\u00b0F",
@@ -1184,7 +1177,7 @@
           "tmin_f": 29.7,
           "precip_in": 0.346,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.4,
+          "trailing_rain_14d_in": 4.09,
           "trailing_rain_3d_in": 0.62,
           "reasons": [
             "tmax 38\u00b0F < 55\u00b0F",
@@ -1198,7 +1191,7 @@
           "tmin_f": 21.7,
           "precip_in": 0.11,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.51,
+          "trailing_rain_14d_in": 4.21,
           "trailing_rain_3d_in": 0.71,
           "reasons": [
             "tmax 30\u00b0F < 55\u00b0F",
@@ -1212,7 +1205,7 @@
           "tmin_f": 23.8,
           "precip_in": 0.343,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.85,
+          "trailing_rain_14d_in": 4.55,
           "trailing_rain_3d_in": 0.8,
           "reasons": [
             "tmax 37\u00b0F < 55\u00b0F",
@@ -1222,100 +1215,113 @@
         },
         {
           "date": "2026-12-17",
-          "tmax_f": 34.1,
+          "tmax_f": 33.2,
           "tmin_f": 25.7,
-          "precip_in": 0.965,
+          "precip_in": 0.626,
           "qualifies": false,
-          "trailing_rain_14d_in": 5.51,
-          "trailing_rain_3d_in": 1.42,
+          "trailing_rain_14d_in": 5.17,
+          "trailing_rain_3d_in": 1.08,
           "reasons": [
-            "tmax 34\u00b0F < 55\u00b0F",
+            "tmax 33\u00b0F < 55\u00b0F",
             "tmin 26\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-18",
-          "tmax_f": 32.4,
-          "tmin_f": 28.8,
-          "precip_in": 1.768,
+          "tmax_f": 33.2,
+          "tmin_f": 29.5,
+          "precip_in": 1.732,
           "qualifies": false,
-          "trailing_rain_14d_in": 7.28,
-          "trailing_rain_3d_in": 3.08,
+          "trailing_rain_14d_in": 6.91,
+          "trailing_rain_3d_in": 2.7,
           "reasons": [
-            "tmax 32\u00b0F < 55\u00b0F",
-            "tmin 29\u00b0F < 34\u00b0F",
+            "tmax 33\u00b0F < 55\u00b0F",
+            "tmin 30\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-19",
-          "tmax_f": 30.9,
-          "tmin_f": 15.0,
-          "precip_in": 0.881,
+          "tmax_f": 29.6,
+          "tmin_f": 21.6,
+          "precip_in": 0.906,
           "qualifies": false,
-          "trailing_rain_14d_in": 8.16,
-          "trailing_rain_3d_in": 3.61,
+          "trailing_rain_14d_in": 7.81,
+          "trailing_rain_3d_in": 3.26,
           "reasons": [
-            "tmax 31\u00b0F < 55\u00b0F",
-            "tmin 15\u00b0F < 34\u00b0F",
+            "tmax 30\u00b0F < 55\u00b0F",
+            "tmin 22\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-20",
-          "tmax_f": 23.5,
-          "tmin_f": 6.6,
-          "precip_in": 0.102,
+          "tmax_f": 24.9,
+          "tmin_f": 2.0,
+          "precip_in": 1.507,
           "qualifies": false,
-          "trailing_rain_14d_in": 8.26,
-          "trailing_rain_3d_in": 2.75,
+          "trailing_rain_14d_in": 9.32,
+          "trailing_rain_3d_in": 4.14,
           "reasons": [
-            "tmax 24\u00b0F < 55\u00b0F",
-            "tmin 7\u00b0F < 34\u00b0F",
+            "tmax 25\u00b0F < 55\u00b0F",
+            "tmin 2\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-21",
-          "tmax_f": 21.5,
-          "tmin_f": -2.4,
-          "precip_in": 0.008,
+          "tmax_f": 23.5,
+          "tmin_f": -5.0,
+          "precip_in": 0.331,
           "qualifies": false,
-          "trailing_rain_14d_in": 8.24,
-          "trailing_rain_3d_in": 0.99,
+          "trailing_rain_14d_in": 9.62,
+          "trailing_rain_3d_in": 2.74,
           "reasons": [
-            "tmax 22\u00b0F < 55\u00b0F",
-            "tmin -2\u00b0F < 34\u00b0F",
+            "tmax 24\u00b0F < 55\u00b0F",
+            "tmin -5\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-22",
-          "tmax_f": 23.3,
-          "tmin_f": -4.3,
+          "tmax_f": 24.8,
+          "tmin_f": -4.8,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 6.72,
-          "trailing_rain_3d_in": 0.11,
+          "trailing_rain_14d_in": 8.1,
+          "trailing_rain_3d_in": 1.84,
           "reasons": [
-            "tmax 23\u00b0F < 55\u00b0F",
-            "tmin -4\u00b0F < 34\u00b0F",
+            "tmax 25\u00b0F < 55\u00b0F",
+            "tmin -5\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-23",
-          "tmax_f": 25.4,
-          "tmin_f": -1.8,
-          "precip_in": 0.039,
+          "tmax_f": 25.7,
+          "tmin_f": -2.4,
+          "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 5.94,
-          "trailing_rain_3d_in": 0.05,
+          "trailing_rain_14d_in": 7.28,
+          "trailing_rain_3d_in": 0.33,
           "reasons": [
-            "tmax 25\u00b0F < 55\u00b0F",
+            "tmax 26\u00b0F < 55\u00b0F",
             "tmin -2\u00b0F < 34\u00b0F",
-            "3d rain 0.05\" < 0.05\"",
+            "hard freeze in trailing 7d"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "tmax_f": 29.6,
+          "tmin_f": 3.7,
+          "precip_in": 0.402,
+          "qualifies": false,
+          "trailing_rain_14d_in": 6.69,
+          "trailing_rain_3d_in": 0.4,
+          "reasons": [
+            "tmax 30\u00b0F < 55\u00b0F",
+            "tmin 4\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         }
@@ -1327,29 +1333,17 @@
       "burn_id": "beargulch",
       "days": [
         {
-          "date": "2026-12-03",
-          "tmax_f": 41.3,
-          "tmin_f": 36.1,
-          "precip_in": 0.291,
-          "qualifies": false,
-          "trailing_rain_14d_in": 0.29,
-          "trailing_rain_3d_in": 0.29,
-          "reasons": [
-            "tmax 41\u00b0F < 55\u00b0F",
-            "14d rain 0.29\" < 1.0\""
-          ]
-        },
-        {
           "date": "2026-12-04",
           "tmax_f": 40.8,
           "tmin_f": 37.4,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.29,
-          "trailing_rain_3d_in": 0.29,
+          "trailing_rain_14d_in": 0.0,
+          "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 41\u00b0F < 55\u00b0F",
-            "14d rain 0.29\" < 1.0\""
+            "14d rain 0.00\" < 1.0\"",
+            "3d rain 0.00\" < 0.05\""
           ]
         },
         {
@@ -1358,11 +1352,12 @@
           "tmin_f": 36.5,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.29,
-          "trailing_rain_3d_in": 0.29,
+          "trailing_rain_14d_in": 0.0,
+          "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 43\u00b0F < 55\u00b0F",
-            "14d rain 0.29\" < 1.0\""
+            "14d rain 0.00\" < 1.0\"",
+            "3d rain 0.00\" < 0.05\""
           ]
         },
         {
@@ -1371,11 +1366,11 @@
           "tmin_f": 35.6,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.29,
+          "trailing_rain_14d_in": 0.0,
           "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 41\u00b0F < 55\u00b0F",
-            "14d rain 0.29\" < 1.0\"",
+            "14d rain 0.00\" < 1.0\"",
             "3d rain 0.00\" < 0.05\""
           ]
         },
@@ -1385,11 +1380,11 @@
           "tmin_f": 37.8,
           "precip_in": 0.409,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.7,
+          "trailing_rain_14d_in": 0.41,
           "trailing_rain_3d_in": 0.41,
           "reasons": [
             "tmax 45\u00b0F < 55\u00b0F",
-            "14d rain 0.70\" < 1.0\""
+            "14d rain 0.41\" < 1.0\""
           ]
         },
         {
@@ -1398,11 +1393,11 @@
           "tmin_f": 40.7,
           "precip_in": 0.291,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.99,
+          "trailing_rain_14d_in": 0.7,
           "trailing_rain_3d_in": 0.7,
           "reasons": [
             "tmax 48\u00b0F < 55\u00b0F",
-            "14d rain 0.99\" < 1.0\""
+            "14d rain 0.70\" < 1.0\""
           ]
         },
         {
@@ -1411,7 +1406,7 @@
           "tmin_f": 41.4,
           "precip_in": 1.217,
           "qualifies": false,
-          "trailing_rain_14d_in": 2.21,
+          "trailing_rain_14d_in": 1.92,
           "trailing_rain_3d_in": 1.92,
           "reasons": [
             "tmax 49\u00b0F < 55\u00b0F"
@@ -1423,7 +1418,7 @@
           "tmin_f": 33.5,
           "precip_in": 2.264,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.47,
+          "trailing_rain_14d_in": 4.18,
           "trailing_rain_3d_in": 3.77,
           "reasons": [
             "tmax 46\u00b0F < 55\u00b0F",
@@ -1436,7 +1431,7 @@
           "tmin_f": 32.5,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.47,
+          "trailing_rain_14d_in": 4.18,
           "trailing_rain_3d_in": 3.48,
           "reasons": [
             "tmax 39\u00b0F < 55\u00b0F",
@@ -1449,7 +1444,7 @@
           "tmin_f": 31.6,
           "precip_in": 0.055,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.53,
+          "trailing_rain_14d_in": 4.24,
           "trailing_rain_3d_in": 2.32,
           "reasons": [
             "tmax 35\u00b0F < 55\u00b0F",
@@ -1462,7 +1457,7 @@
           "tmin_f": 35.2,
           "precip_in": 0.433,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.96,
+          "trailing_rain_14d_in": 4.67,
           "trailing_rain_3d_in": 0.49,
           "reasons": [
             "tmax 44\u00b0F < 55\u00b0F"
@@ -1474,7 +1469,7 @@
           "tmin_f": 37.5,
           "precip_in": 1.362,
           "qualifies": false,
-          "trailing_rain_14d_in": 6.32,
+          "trailing_rain_14d_in": 6.03,
           "trailing_rain_3d_in": 1.85,
           "reasons": [
             "tmax 45\u00b0F < 55\u00b0F"
@@ -1486,7 +1481,7 @@
           "tmin_f": 33.2,
           "precip_in": 0.398,
           "qualifies": false,
-          "trailing_rain_14d_in": 6.72,
+          "trailing_rain_14d_in": 6.43,
           "trailing_rain_3d_in": 2.19,
           "reasons": [
             "tmax 43\u00b0F < 55\u00b0F",
@@ -1499,7 +1494,7 @@
           "tmin_f": 32.1,
           "precip_in": 0.642,
           "qualifies": false,
-          "trailing_rain_14d_in": 7.36,
+          "trailing_rain_14d_in": 7.07,
           "trailing_rain_3d_in": 2.4,
           "reasons": [
             "tmax 39\u00b0F < 55\u00b0F",
@@ -1508,97 +1503,109 @@
         },
         {
           "date": "2026-12-17",
-          "tmax_f": 43.7,
+          "tmax_f": 44.2,
           "tmin_f": 34.8,
-          "precip_in": 2.441,
+          "precip_in": 1.638,
           "qualifies": false,
-          "trailing_rain_14d_in": 9.51,
-          "trailing_rain_3d_in": 3.48,
+          "trailing_rain_14d_in": 8.71,
+          "trailing_rain_3d_in": 2.68,
           "reasons": [
             "tmax 44\u00b0F < 55\u00b0F"
           ]
         },
         {
           "date": "2026-12-18",
-          "tmax_f": 40.8,
-          "tmin_f": 35.8,
-          "precip_in": 0.425,
+          "tmax_f": 44.3,
+          "tmin_f": 35.0,
+          "precip_in": 0.189,
           "qualifies": false,
-          "trailing_rain_14d_in": 9.94,
-          "trailing_rain_3d_in": 3.51,
+          "trailing_rain_14d_in": 8.9,
+          "trailing_rain_3d_in": 2.47,
           "reasons": [
-            "tmax 41\u00b0F < 55\u00b0F"
+            "tmax 44\u00b0F < 55\u00b0F"
           ]
         },
         {
           "date": "2026-12-19",
-          "tmax_f": 36.2,
-          "tmin_f": 28.8,
-          "precip_in": 0.034,
+          "tmax_f": 35.0,
+          "tmin_f": 31.6,
+          "precip_in": 0.106,
           "qualifies": false,
-          "trailing_rain_14d_in": 9.97,
-          "trailing_rain_3d_in": 2.9,
+          "trailing_rain_14d_in": 9.0,
+          "trailing_rain_3d_in": 1.93,
           "reasons": [
-            "tmax 36\u00b0F < 55\u00b0F",
-            "tmin 29\u00b0F < 34\u00b0F",
-            "hard freeze in trailing 7d"
+            "tmax 35\u00b0F < 55\u00b0F",
+            "tmin 32\u00b0F < 34\u00b0F"
           ]
         },
         {
           "date": "2026-12-20",
-          "tmax_f": 33.5,
-          "tmin_f": 22.9,
-          "precip_in": 0.0,
+          "tmax_f": 33.7,
+          "tmin_f": 25.1,
+          "precip_in": 0.063,
           "qualifies": false,
-          "trailing_rain_14d_in": 9.97,
-          "trailing_rain_3d_in": 0.46,
+          "trailing_rain_14d_in": 9.07,
+          "trailing_rain_3d_in": 0.36,
           "reasons": [
             "tmax 34\u00b0F < 55\u00b0F",
-            "tmin 23\u00b0F < 34\u00b0F",
+            "tmin 25\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-21",
-          "tmax_f": 32.1,
-          "tmin_f": 21.4,
-          "precip_in": 0.0,
+          "tmax_f": 33.3,
+          "tmin_f": 22.7,
+          "precip_in": 0.008,
           "qualifies": false,
-          "trailing_rain_14d_in": 9.56,
-          "trailing_rain_3d_in": 0.03,
+          "trailing_rain_14d_in": 8.67,
+          "trailing_rain_3d_in": 0.18,
           "reasons": [
-            "tmax 32\u00b0F < 55\u00b0F",
-            "tmin 21\u00b0F < 34\u00b0F",
-            "3d rain 0.03\" < 0.05\"",
+            "tmax 33\u00b0F < 55\u00b0F",
+            "tmin 23\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-22",
-          "tmax_f": 30.2,
-          "tmin_f": 20.2,
+          "tmax_f": 32.1,
+          "tmin_f": 20.3,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 9.27,
-          "trailing_rain_3d_in": 0.0,
+          "trailing_rain_14d_in": 8.38,
+          "trailing_rain_3d_in": 0.07,
           "reasons": [
-            "tmax 30\u00b0F < 55\u00b0F",
+            "tmax 32\u00b0F < 55\u00b0F",
             "tmin 20\u00b0F < 34\u00b0F",
-            "3d rain 0.00\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-23",
-          "tmax_f": 31.9,
-          "tmin_f": 22.2,
-          "precip_in": 0.547,
+          "tmax_f": 31.4,
+          "tmin_f": 22.1,
+          "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 8.6,
-          "trailing_rain_3d_in": 0.55,
+          "trailing_rain_14d_in": 7.16,
+          "trailing_rain_3d_in": 0.01,
           "reasons": [
-            "tmax 32\u00b0F < 55\u00b0F",
+            "tmax 31\u00b0F < 55\u00b0F",
             "tmin 22\u00b0F < 34\u00b0F",
+            "3d rain 0.01\" < 0.05\"",
+            "hard freeze in trailing 7d"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "tmax_f": 32.6,
+          "tmin_f": 29.8,
+          "precip_in": 1.138,
+          "qualifies": false,
+          "trailing_rain_14d_in": 6.03,
+          "trailing_rain_3d_in": 1.14,
+          "reasons": [
+            "tmax 33\u00b0F < 55\u00b0F",
+            "tmin 30\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         }
@@ -1610,33 +1617,18 @@
       "burn_id": "retreat",
       "days": [
         {
-          "date": "2026-12-03",
-          "tmax_f": 32.0,
-          "tmin_f": 26.6,
-          "precip_in": 0.185,
-          "qualifies": false,
-          "trailing_rain_14d_in": 0.18,
-          "trailing_rain_3d_in": 0.18,
-          "reasons": [
-            "tmax 32\u00b0F < 55\u00b0F",
-            "tmin 27\u00b0F < 34\u00b0F",
-            "14d rain 0.18\" < 1.0\"",
-            "hard freeze in trailing 7d"
-          ]
-        },
-        {
           "date": "2026-12-04",
           "tmax_f": 35.4,
           "tmin_f": 30.5,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.18,
-          "trailing_rain_3d_in": 0.18,
+          "trailing_rain_14d_in": 0.0,
+          "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 35\u00b0F < 55\u00b0F",
             "tmin 30\u00b0F < 34\u00b0F",
-            "14d rain 0.18\" < 1.0\"",
-            "hard freeze in trailing 7d"
+            "14d rain 0.00\" < 1.0\"",
+            "3d rain 0.00\" < 0.05\""
           ]
         },
         {
@@ -1645,12 +1637,13 @@
           "tmin_f": 24.4,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.18,
-          "trailing_rain_3d_in": 0.18,
+          "trailing_rain_14d_in": 0.0,
+          "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 35\u00b0F < 55\u00b0F",
             "tmin 24\u00b0F < 34\u00b0F",
-            "14d rain 0.18\" < 1.0\"",
+            "14d rain 0.00\" < 1.0\"",
+            "3d rain 0.00\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -1660,12 +1653,12 @@
           "tmin_f": 22.1,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.18,
+          "trailing_rain_14d_in": 0.0,
           "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 29\u00b0F < 55\u00b0F",
             "tmin 22\u00b0F < 34\u00b0F",
-            "14d rain 0.18\" < 1.0\"",
+            "14d rain 0.00\" < 1.0\"",
             "3d rain 0.00\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
@@ -1676,12 +1669,12 @@
           "tmin_f": 24.5,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.18,
+          "trailing_rain_14d_in": 0.0,
           "trailing_rain_3d_in": 0.0,
           "reasons": [
             "tmax 34\u00b0F < 55\u00b0F",
             "tmin 24\u00b0F < 34\u00b0F",
-            "14d rain 0.18\" < 1.0\"",
+            "14d rain 0.00\" < 1.0\"",
             "3d rain 0.00\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
@@ -1692,12 +1685,12 @@
           "tmin_f": 32.2,
           "precip_in": 0.402,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.59,
+          "trailing_rain_14d_in": 0.4,
           "trailing_rain_3d_in": 0.4,
           "reasons": [
             "tmax 41\u00b0F < 55\u00b0F",
             "tmin 32\u00b0F < 34\u00b0F",
-            "14d rain 0.59\" < 1.0\"",
+            "14d rain 0.40\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -1707,12 +1700,12 @@
           "tmin_f": 31.4,
           "precip_in": 0.075,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.66,
+          "trailing_rain_14d_in": 0.48,
           "trailing_rain_3d_in": 0.48,
           "reasons": [
             "tmax 43\u00b0F < 55\u00b0F",
             "tmin 31\u00b0F < 34\u00b0F",
-            "14d rain 0.66\" < 1.0\"",
+            "14d rain 0.48\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -1722,12 +1715,12 @@
           "tmin_f": 28.8,
           "precip_in": 0.146,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.81,
+          "trailing_rain_14d_in": 0.62,
           "trailing_rain_3d_in": 0.62,
           "reasons": [
             "tmax 41\u00b0F < 55\u00b0F",
             "tmin 29\u00b0F < 34\u00b0F",
-            "14d rain 0.81\" < 1.0\"",
+            "14d rain 0.62\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -1737,12 +1730,12 @@
           "tmin_f": 21.5,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.81,
+          "trailing_rain_14d_in": 0.62,
           "trailing_rain_3d_in": 0.22,
           "reasons": [
             "tmax 31\u00b0F < 55\u00b0F",
             "tmin 22\u00b0F < 34\u00b0F",
-            "14d rain 0.81\" < 1.0\"",
+            "14d rain 0.62\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -1752,12 +1745,12 @@
           "tmin_f": 18.2,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.81,
+          "trailing_rain_14d_in": 0.62,
           "trailing_rain_3d_in": 0.15,
           "reasons": [
             "tmax 30\u00b0F < 55\u00b0F",
             "tmin 18\u00b0F < 34\u00b0F",
-            "14d rain 0.81\" < 1.0\"",
+            "14d rain 0.62\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -1767,12 +1760,12 @@
           "tmin_f": 24.9,
           "precip_in": 0.134,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.94,
+          "trailing_rain_14d_in": 0.76,
           "trailing_rain_3d_in": 0.13,
           "reasons": [
             "tmax 38\u00b0F < 55\u00b0F",
             "tmin 25\u00b0F < 34\u00b0F",
-            "14d rain 0.94\" < 1.0\"",
+            "14d rain 0.76\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -1782,12 +1775,12 @@
           "tmin_f": 30.1,
           "precip_in": 0.028,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.97,
+          "trailing_rain_14d_in": 0.79,
           "trailing_rain_3d_in": 0.16,
           "reasons": [
             "tmax 39\u00b0F < 55\u00b0F",
             "tmin 30\u00b0F < 34\u00b0F",
-            "14d rain 0.97\" < 1.0\"",
+            "14d rain 0.79\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -1797,11 +1790,12 @@
           "tmin_f": 23.2,
           "precip_in": 0.043,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.01,
+          "trailing_rain_14d_in": 0.83,
           "trailing_rain_3d_in": 0.21,
           "reasons": [
             "tmax 33\u00b0F < 55\u00b0F",
             "tmin 23\u00b0F < 34\u00b0F",
+            "14d rain 0.83\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -1811,22 +1805,38 @@
           "tmin_f": 22.7,
           "precip_in": 0.075,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.09,
+          "trailing_rain_14d_in": 0.9,
           "trailing_rain_3d_in": 0.15,
           "reasons": [
             "tmax 27\u00b0F < 55\u00b0F",
             "tmin 23\u00b0F < 34\u00b0F",
+            "14d rain 0.90\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-17",
-          "tmax_f": 35.5,
+          "tmax_f": 35.6,
           "tmin_f": 25.0,
-          "precip_in": 0.217,
+          "precip_in": 0.063,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.12,
-          "trailing_rain_3d_in": 0.33,
+          "trailing_rain_14d_in": 0.97,
+          "trailing_rain_3d_in": 0.18,
+          "reasons": [
+            "tmax 36\u00b0F < 55\u00b0F",
+            "tmin 25\u00b0F < 34\u00b0F",
+            "14d rain 0.97\" < 1.0\"",
+            "hard freeze in trailing 7d"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "tmax_f": 36.1,
+          "tmin_f": 24.7,
+          "precip_in": 0.205,
+          "qualifies": false,
+          "trailing_rain_14d_in": 1.17,
+          "trailing_rain_3d_in": 0.34,
           "reasons": [
             "tmax 36\u00b0F < 55\u00b0F",
             "tmin 25\u00b0F < 34\u00b0F",
@@ -1834,87 +1844,86 @@
           ]
         },
         {
-          "date": "2026-12-18",
-          "tmax_f": 34.3,
-          "tmin_f": 25.8,
-          "precip_in": 0.449,
-          "qualifies": false,
-          "trailing_rain_14d_in": 1.57,
-          "trailing_rain_3d_in": 0.74,
-          "reasons": [
-            "tmax 34\u00b0F < 55\u00b0F",
-            "tmin 26\u00b0F < 34\u00b0F",
-            "hard freeze in trailing 7d"
-          ]
-        },
-        {
           "date": "2026-12-19",
-          "tmax_f": 32.5,
-          "tmin_f": 18.5,
-          "precip_in": 0.203,
+          "tmax_f": 30.4,
+          "tmin_f": 20.5,
+          "precip_in": 0.465,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.77,
-          "trailing_rain_3d_in": 0.87,
+          "trailing_rain_14d_in": 1.64,
+          "trailing_rain_3d_in": 0.73,
           "reasons": [
-            "tmax 32\u00b0F < 55\u00b0F",
-            "tmin 18\u00b0F < 34\u00b0F",
+            "tmax 30\u00b0F < 55\u00b0F",
+            "tmin 20\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-20",
-          "tmax_f": 24.0,
-          "tmin_f": 15.5,
-          "precip_in": 0.134,
+          "tmax_f": 24.8,
+          "tmin_f": 14.5,
+          "precip_in": 1.423,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.91,
-          "trailing_rain_3d_in": 0.79,
+          "trailing_rain_14d_in": 3.06,
+          "trailing_rain_3d_in": 2.09,
           "reasons": [
-            "tmax 24\u00b0F < 55\u00b0F",
-            "tmin 16\u00b0F < 34\u00b0F",
+            "tmax 25\u00b0F < 55\u00b0F",
+            "tmin 14\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-21",
-          "tmax_f": 22.4,
-          "tmin_f": 7.3,
-          "precip_in": 0.0,
+          "tmax_f": 24.8,
+          "tmin_f": 9.1,
+          "precip_in": 0.079,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.91,
-          "trailing_rain_3d_in": 0.34,
+          "trailing_rain_14d_in": 3.14,
+          "trailing_rain_3d_in": 1.97,
           "reasons": [
-            "tmax 22\u00b0F < 55\u00b0F",
-            "tmin 7\u00b0F < 34\u00b0F",
+            "tmax 25\u00b0F < 55\u00b0F",
+            "tmin 9\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-22",
-          "tmax_f": 25.4,
-          "tmin_f": 5.2,
+          "tmax_f": 22.5,
+          "tmin_f": 5.5,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.5,
-          "trailing_rain_3d_in": 0.13,
+          "trailing_rain_14d_in": 2.74,
+          "trailing_rain_3d_in": 1.5,
           "reasons": [
-            "tmax 25\u00b0F < 55\u00b0F",
-            "tmin 5\u00b0F < 34\u00b0F",
+            "tmax 22\u00b0F < 55\u00b0F",
+            "tmin 6\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-23",
-          "tmax_f": 26.0,
-          "tmin_f": 7.6,
-          "precip_in": 0.012,
+          "tmax_f": 22.8,
+          "tmin_f": 4.2,
+          "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.44,
-          "trailing_rain_3d_in": 0.01,
+          "trailing_rain_14d_in": 2.66,
+          "trailing_rain_3d_in": 0.08,
           "reasons": [
-            "tmax 26\u00b0F < 55\u00b0F",
-            "tmin 8\u00b0F < 34\u00b0F",
-            "3d rain 0.01\" < 0.05\"",
+            "tmax 23\u00b0F < 55\u00b0F",
+            "tmin 4\u00b0F < 34\u00b0F",
+            "hard freeze in trailing 7d"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "tmax_f": 18.5,
+          "tmin_f": 3.2,
+          "precip_in": 0.189,
+          "qualifies": false,
+          "trailing_rain_14d_in": 2.7,
+          "trailing_rain_3d_in": 0.19,
+          "reasons": [
+            "tmax 18\u00b0F < 55\u00b0F",
+            "tmin 3\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         }
@@ -1926,32 +1935,18 @@
       "burn_id": "pioneer",
       "days": [
         {
-          "date": "2026-12-03",
-          "tmax_f": 27.6,
-          "tmin_f": 19.8,
-          "precip_in": 0.126,
-          "qualifies": false,
-          "trailing_rain_14d_in": 0.13,
-          "trailing_rain_3d_in": 0.13,
-          "reasons": [
-            "tmax 28\u00b0F < 55\u00b0F",
-            "tmin 20\u00b0F < 34\u00b0F",
-            "14d rain 0.13\" < 1.0\"",
-            "hard freeze in trailing 7d"
-          ]
-        },
-        {
           "date": "2026-12-04",
           "tmax_f": 31.5,
           "tmin_f": 20.4,
           "precip_in": 0.016,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.14,
-          "trailing_rain_3d_in": 0.14,
+          "trailing_rain_14d_in": 0.02,
+          "trailing_rain_3d_in": 0.02,
           "reasons": [
             "tmax 32\u00b0F < 55\u00b0F",
             "tmin 20\u00b0F < 34\u00b0F",
-            "14d rain 0.14\" < 1.0\"",
+            "14d rain 0.02\" < 1.0\"",
+            "3d rain 0.02\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -1961,12 +1956,13 @@
           "tmin_f": 19.2,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.14,
-          "trailing_rain_3d_in": 0.14,
+          "trailing_rain_14d_in": 0.02,
+          "trailing_rain_3d_in": 0.02,
           "reasons": [
             "tmax 31\u00b0F < 55\u00b0F",
             "tmin 19\u00b0F < 34\u00b0F",
-            "14d rain 0.14\" < 1.0\"",
+            "14d rain 0.02\" < 1.0\"",
+            "3d rain 0.02\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -1976,12 +1972,12 @@
           "tmin_f": 18.5,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.14,
+          "trailing_rain_14d_in": 0.02,
           "trailing_rain_3d_in": 0.02,
           "reasons": [
             "tmax 29\u00b0F < 55\u00b0F",
             "tmin 18\u00b0F < 34\u00b0F",
-            "14d rain 0.14\" < 1.0\"",
+            "14d rain 0.02\" < 1.0\"",
             "3d rain 0.02\" < 0.05\"",
             "hard freeze in trailing 7d"
           ]
@@ -1992,12 +1988,12 @@
           "tmin_f": 20.9,
           "precip_in": 0.177,
           "qualifies": false,
-          "trailing_rain_14d_in": 0.32,
+          "trailing_rain_14d_in": 0.19,
           "trailing_rain_3d_in": 0.18,
           "reasons": [
             "tmax 34\u00b0F < 55\u00b0F",
             "tmin 21\u00b0F < 34\u00b0F",
-            "14d rain 0.32\" < 1.0\"",
+            "14d rain 0.19\" < 1.0\"",
             "hard freeze in trailing 7d"
           ]
         },
@@ -2007,7 +2003,7 @@
           "tmin_f": 21.7,
           "precip_in": 1.339,
           "qualifies": false,
-          "trailing_rain_14d_in": 1.66,
+          "trailing_rain_14d_in": 1.53,
           "trailing_rain_3d_in": 1.52,
           "reasons": [
             "tmax 33\u00b0F < 55\u00b0F",
@@ -2021,7 +2017,7 @@
           "tmin_f": 22.8,
           "precip_in": 0.591,
           "qualifies": false,
-          "trailing_rain_14d_in": 2.25,
+          "trailing_rain_14d_in": 2.12,
           "trailing_rain_3d_in": 2.11,
           "reasons": [
             "tmax 34\u00b0F < 55\u00b0F",
@@ -2035,7 +2031,7 @@
           "tmin_f": 16.8,
           "precip_in": 0.815,
           "qualifies": false,
-          "trailing_rain_14d_in": 3.06,
+          "trailing_rain_14d_in": 2.94,
           "trailing_rain_3d_in": 2.75,
           "reasons": [
             "tmax 33\u00b0F < 55\u00b0F",
@@ -2049,7 +2045,7 @@
           "tmin_f": 11.5,
           "precip_in": 0.299,
           "qualifies": false,
-          "trailing_rain_14d_in": 3.36,
+          "trailing_rain_14d_in": 3.24,
           "trailing_rain_3d_in": 1.7,
           "reasons": [
             "tmax 20\u00b0F < 55\u00b0F",
@@ -2063,7 +2059,7 @@
           "tmin_f": 10.6,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 3.36,
+          "trailing_rain_14d_in": 3.24,
           "trailing_rain_3d_in": 1.11,
           "reasons": [
             "tmax 23\u00b0F < 55\u00b0F",
@@ -2077,7 +2073,7 @@
           "tmin_f": 21.2,
           "precip_in": 0.228,
           "qualifies": false,
-          "trailing_rain_14d_in": 3.59,
+          "trailing_rain_14d_in": 3.46,
           "trailing_rain_3d_in": 0.53,
           "reasons": [
             "tmax 33\u00b0F < 55\u00b0F",
@@ -2091,7 +2087,7 @@
           "tmin_f": 26.2,
           "precip_in": 0.114,
           "qualifies": false,
-          "trailing_rain_14d_in": 3.71,
+          "trailing_rain_14d_in": 3.58,
           "trailing_rain_3d_in": 0.34,
           "reasons": [
             "tmax 33\u00b0F < 55\u00b0F",
@@ -2105,7 +2101,7 @@
           "tmin_f": 18.3,
           "precip_in": 0.465,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.17,
+          "trailing_rain_14d_in": 4.04,
           "trailing_rain_3d_in": 0.81,
           "reasons": [
             "tmax 26\u00b0F < 55\u00b0F",
@@ -2119,7 +2115,7 @@
           "tmin_f": 16.5,
           "precip_in": 0.102,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.27,
+          "trailing_rain_14d_in": 4.15,
           "trailing_rain_3d_in": 0.68,
           "reasons": [
             "tmax 26\u00b0F < 55\u00b0F",
@@ -2129,101 +2125,114 @@
         },
         {
           "date": "2026-12-17",
-          "tmax_f": 29.3,
+          "tmax_f": 27.9,
           "tmin_f": 20.3,
-          "precip_in": 0.929,
+          "precip_in": 0.236,
           "qualifies": false,
-          "trailing_rain_14d_in": 5.08,
-          "trailing_rain_3d_in": 1.5,
+          "trailing_rain_14d_in": 4.38,
+          "trailing_rain_3d_in": 0.8,
           "reasons": [
-            "tmax 29\u00b0F < 55\u00b0F",
+            "tmax 28\u00b0F < 55\u00b0F",
             "tmin 20\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-18",
-          "tmax_f": 28.1,
-          "tmin_f": 17.3,
-          "precip_in": 1.244,
+          "tmax_f": 29.3,
+          "tmin_f": 18.8,
+          "precip_in": 1.311,
           "qualifies": false,
-          "trailing_rain_14d_in": 6.3,
-          "trailing_rain_3d_in": 2.27,
+          "trailing_rain_14d_in": 5.68,
+          "trailing_rain_3d_in": 1.65,
           "reasons": [
-            "tmax 28\u00b0F < 55\u00b0F",
-            "tmin 17\u00b0F < 34\u00b0F",
+            "tmax 29\u00b0F < 55\u00b0F",
+            "tmin 19\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-19",
-          "tmax_f": 21.8,
-          "tmin_f": -0.5,
-          "precip_in": 0.554,
+          "tmax_f": 20.2,
+          "tmin_f": 13.0,
+          "precip_in": 0.252,
           "qualifies": false,
-          "trailing_rain_14d_in": 6.86,
-          "trailing_rain_3d_in": 2.73,
+          "trailing_rain_14d_in": 5.93,
+          "trailing_rain_3d_in": 1.8,
           "reasons": [
-            "tmax 22\u00b0F < 55\u00b0F",
-            "tmin -0\u00b0F < 34\u00b0F",
+            "tmax 20\u00b0F < 55\u00b0F",
+            "tmin 13\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-20",
-          "tmax_f": 16.9,
-          "tmin_f": 3.0,
-          "precip_in": 0.031,
+          "tmax_f": 18.3,
+          "tmin_f": 8.6,
+          "precip_in": 0.488,
           "qualifies": false,
-          "trailing_rain_14d_in": 6.89,
-          "trailing_rain_3d_in": 1.83,
+          "trailing_rain_14d_in": 6.42,
+          "trailing_rain_3d_in": 2.05,
           "reasons": [
-            "tmax 17\u00b0F < 55\u00b0F",
-            "tmin 3\u00b0F < 34\u00b0F",
+            "tmax 18\u00b0F < 55\u00b0F",
+            "tmin 9\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-21",
-          "tmax_f": 14.1,
-          "tmin_f": -8.7,
-          "precip_in": 0.0,
+          "tmax_f": 16.3,
+          "tmin_f": -5.6,
+          "precip_in": 0.016,
           "qualifies": false,
-          "trailing_rain_14d_in": 6.71,
-          "trailing_rain_3d_in": 0.59,
+          "trailing_rain_14d_in": 6.26,
+          "trailing_rain_3d_in": 0.76,
           "reasons": [
-            "tmax 14\u00b0F < 55\u00b0F",
-            "tmin -9\u00b0F < 34\u00b0F",
+            "tmax 16\u00b0F < 55\u00b0F",
+            "tmin -6\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-22",
-          "tmax_f": 17.4,
-          "tmin_f": -11.8,
+          "tmax_f": 16.5,
+          "tmin_f": -9.2,
           "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 5.37,
-          "trailing_rain_3d_in": 0.03,
+          "trailing_rain_14d_in": 4.92,
+          "trailing_rain_3d_in": 0.5,
           "reasons": [
-            "tmax 17\u00b0F < 55\u00b0F",
-            "tmin -12\u00b0F < 34\u00b0F",
-            "3d rain 0.03\" < 0.05\"",
+            "tmax 16\u00b0F < 55\u00b0F",
+            "tmin -9\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         },
         {
           "date": "2026-12-23",
-          "tmax_f": 20.0,
-          "tmin_f": -7.7,
-          "precip_in": 0.004,
+          "tmax_f": 19.3,
+          "tmin_f": -9.1,
+          "precip_in": 0.0,
           "qualifies": false,
-          "trailing_rain_14d_in": 4.79,
-          "trailing_rain_3d_in": 0.0,
+          "trailing_rain_14d_in": 4.33,
+          "trailing_rain_3d_in": 0.02,
           "reasons": [
-            "tmax 20\u00b0F < 55\u00b0F",
-            "tmin -8\u00b0F < 34\u00b0F",
-            "3d rain 0.00\" < 0.05\"",
+            "tmax 19\u00b0F < 55\u00b0F",
+            "tmin -9\u00b0F < 34\u00b0F",
+            "3d rain 0.02\" < 0.05\"",
+            "hard freeze in trailing 7d"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "tmax_f": 16.2,
+          "tmin_f": -5.5,
+          "precip_in": 0.154,
+          "qualifies": false,
+          "trailing_rain_14d_in": 3.67,
+          "trailing_rain_3d_in": 0.15,
+          "reasons": [
+            "tmax 16\u00b0F < 55\u00b0F",
+            "tmin -6\u00b0F < 34\u00b0F",
             "hard freeze in trailing 7d"
           ]
         }
