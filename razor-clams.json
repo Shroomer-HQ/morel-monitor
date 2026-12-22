@@ -1,26 +1,9 @@
 {
-  "generated_at_utc": "2026-12-21T21:55:13+00:00",
-  "generated_for_date": "2026-12-21",
+  "generated_at_utc": "2026-12-22T20:08:31+00:00",
+  "generated_for_date": "2026-12-22",
   "source": "https://razorclamsociety.org/dig-dates-time/",
   "error": null,
   "digs": [
-    {
-      "date": "2026-12-21",
-      "weekday": "Monday",
-      "low_tide_local": "4:13 PM",
-      "low_tide_24h": "16:13",
-      "low_tide_ft": -0.6,
-      "beaches": [
-        "Twin Harbors"
-      ],
-      "series": "evening",
-      "datetime_iso": "2026-12-21T16:13:00-08:00",
-      "priority": "priority",
-      "tide_score": 84.0,
-      "in_daylight": true,
-      "sunrise_local": "8:05 AM",
-      "sunset_local": "4:24 PM"
-    },
     {
       "date": "2026-12-22",
       "weekday": "Tuesday",
